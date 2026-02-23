@@ -4,7 +4,7 @@
 
 ## Description of the data and file structure
 
-This repository contains the data and code used for the paper "An exploratory survey of quantitative EEG parameters’ association with two-year neurodevelopmental outcomes in infant cardiac surgery". In short, for this study, EEG recordings were obtained for infants undergoing cardiopulmonary bypass. The channel P3-P4 was extracted, and this signal underwent artifact rejection, filtering, and then quantitative EEG feature extraction for a wide range of spectral and amplitude features. For each signal, each feature was extracted every 30 seconds in windows of 60 seconds (except for rEEG features, which were extracted every 2 seconds). Since there were 82 parameters examined, each of the 19 patients had 82 time series associated to them. Then, for each time series for each patient, 5 summary statistics were calculated: median, IQR, Theil-Sen slope, RMSE around the Theil-Sen slope line of best fit, and Mann-Kendall τ (a measure of time series monotonicity). Therefore, each patient ultimately had 82\*5 = 410 variables generated for them.
+This repository contains the code used for the paper "An exploratory survey of quantitative EEG parameters’ association with two-year neurodevelopmental outcomes in infant cardiac surgery". In short, for this study, EEG recordings were obtained for infants undergoing cardiopulmonary bypass. The channel P3-P4 was extracted, and this signal underwent artifact rejection, filtering, and then quantitative EEG feature extraction for a wide range of spectral and amplitude features. For each signal, each feature was extracted every 30 seconds in windows of 60 seconds (except for rEEG features, which were extracted every 2 seconds). Since there were 82 parameters examined, each of the 19 patients had 82 time series associated to them. Then, for each time series for each patient, 5 summary statistics were calculated: median, IQR, Theil-Sen slope, RMSE around the Theil-Sen slope line of best fit, and Mann-Kendall τ (a measure of time series monotonicity). Therefore, each patient ultimately had 82\*5 = 410 variables generated for them.
 
 Two years after the surgeries, children underwent neurodevelopmental testing with either the Bayley Scales of Infant and Toddler Development-III (Bayley-III) or Vineland Adaptive Behavior Scales, 3^rd^ Edition (VABS-III). Those patients with a composite score more than one standard deviation below the standardized mean on their test were included in the neurodevelopmental delay (ND) group. The other patients were included in the non-ND group.
 
@@ -16,13 +16,7 @@ The repository has 3 main directories, each with various subdirectories. Note th
 
 #### **Data**
 
-This directory contains the data produced in this project.
-
-The file *final\_data.sav* is an SPSS file containing all data (clinical, demographic, outcomes, and EEG) for the 19 patients included in the final analysis; the legend/key for the different variable codings can be found in the *Variables* tab. (NB: these same data, without metadata, can be found in *Statistics Code* directory, as *permutation\_glm.py* pulls from these data.) These data have been omitted from this version of the repository, as institutional approval to share these data publicly is pending.
-
-The file *data\_supplement.pdf* contains a formatted PDF of the results of all analyses.
-
-In the *Time Series* subdirectory, the time series for each parameter for each patient is stored. The file names are formatted as *timeseries\_\[feature]\_\[patient\_number].csv*. Each CSV file has two columns: the first denotes the values for that parameter in each window, while the second denotes the time (in hours) from the start of the time series. These data have been omitted from this version of the repository, as institutional approval to share these data publicly is pending.
+This directory currently does not contain the raw data produced in this project, as public availability of these data is pending institutional approval. Data may be uploaded in the future.
 
 ## Code/software
 
